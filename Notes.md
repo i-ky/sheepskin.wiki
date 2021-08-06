@@ -1,0 +1,1 @@
+Item key, parameters and output format should match [reference implementation](https://git.zabbix.com/projects/ZBX/repos/zabbix/commits/7144b1f5265bc26d662d5c4d84bba75d59c79df0) of native Zabbix item (see [ZBXNEXT-5931](https://support.zabbix.com/browse/ZBXNEXT-5931)). This will allow easier migration between Zabbix agent2 and this module (in both directions) and template reuse.
