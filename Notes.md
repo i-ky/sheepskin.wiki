@@ -40,3 +40,7 @@ Item key, parameters and output format should match [reference implementation](h
   "sha256_fingerprint": "<string>"
 }
 ```
+
+## Testing
+
+A collection of websites with misconfigured certificates: https://badssl.com
